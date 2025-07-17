@@ -1,0 +1,40 @@
+<idea-plugin>
+    <id>com.example.jetbrainsplugin</id>
+    <name>AutoCodeRover</name>
+    <vendor email="zanwen@u.nus.edu" url="https://github.com/Fuzanwenn">Fu Zanwen</vendor>
+
+    <depends>com.intellij.modules.java</depends>
+    <depends>com.intellij.modules.platform</depends> <!-- Core platform module -->
+    <depends>com.intellij.modules.lang</depends> <!-- Language support -->
+    <depends>com.intellij.modules.vcs</depends> <!-- Version Control System support -->
+    <depends>Git4Idea</depends>
+<!--    <depends>org.jetbrains.kotlin</depends>-->
+
+    <description>
+        AutoCodeRover JetBrains IDE Plugin. This plugin brings the power of AutoCodeRover to your IDE.
+    </description>
+
+    <actions>
+        <action id="com.example.jetbrainsplugin.ShowRepoInfoAction" class="com.example.jetbrainsplugin.ShowRepoInfoAction" text="Show Repo Info">
+            <add-to-group group-id="ToolsMenu" anchor="first"/>
+        </action>
+        <action id="com.example.jetbrainsplugin.actions.ZipProjectAction" class="com.example.jetbrainsplugin.actions.ZipProjectAction" text="Zip Project">
+            <add-to-group group-id="ToolsMenu" anchor="first"/>
+        </action>
+        <action id="com.example.jetbrainsplugin.ApplyCodeToEditorAction" class="com.example.jetbrainsplugin.ApplyCodeToEditorAction" text="Apply Code Diff">
+            <add-to-group group-id="ToolsMenu" anchor="first"/>
+        </action>
+    </actions>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow id="AutoCodeRover Assistant"
+                    icon="/icon/acr_logo_vector.svg"
+                    anchor="right"
+                    factoryClass="com.example.jetbrainsplugin.ACRToolWindowFactory"/>
+        <applicationConfigurable instance="com.example.jetbrainsplugin.settings.ACRToolWindowConfigurable"
+                                 displayName="AutoCodeRover Plugin Settings"/>
+<!--        <protocolHandler implementation="com.example.jetbrainsplugin.OpenIDE"/>-->
+    </extensions>
+
+
+</idea-plugin>
