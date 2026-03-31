@@ -13,8 +13,17 @@
 
 ---
 
+## 🎥 Demo
+
+> **See it in action** — ACR autonomously localizes a bug, retrieves context, and generates a patch, all from a natural-language description:
+
+https://github.com/user-attachments/assets/2f54b897-80f5-4396-a5ec-bd7429ba119b
+
+---
+
 ## 📋 Table of Contents
 
+- [Demo](#-demo)
 - [Overview](#-overview)
 - [Key Features](#-key-features)
 - [Architecture](#-architecture)
@@ -251,9 +260,7 @@ Click **Apply** and **OK** to save.
 4. After the run completes, review the patch and choose to **Apply** or **Not Apply**.
 
 #### 🎥 Demo Video
-Watch the full demonstration of prompting ACR Agent to fix a bug / add a feature:
-
-https://github.com/user-attachments/assets/2f54b897-80f5-4396-a5ec-bd7429ba119b
+Watch the full demonstration of prompting ACR Agent to fix a bug / add a feature — also featured [at the top of this README](#-demo).
 
 ---
 
