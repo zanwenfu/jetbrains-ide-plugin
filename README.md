@@ -8,6 +8,7 @@
 [![Kotlin](https://img.shields.io/badge/Kotlin-1.8.21-purple?logo=kotlin)](https://kotlinlang.org/)
 [![IntelliJ Platform](https://img.shields.io/badge/IntelliJ%20Platform-2023.1+-orange?logo=intellij-idea)](https://plugins.jetbrains.com/docs/intellij/welcome.html)
 [![JDK](https://img.shields.io/badge/JDK-17-red?logo=openjdk)](https://openjdk.org/)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/zanwenfu/jetbrains-ide-plugin)
 [![License](https://img.shields.io/badge/License-Apache_2.0-green.svg)](LICENSE)
 
 </div>
