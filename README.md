@@ -8,7 +8,7 @@
 [![Kotlin](https://img.shields.io/badge/Kotlin-1.8.21-purple?logo=kotlin)](https://kotlinlang.org/)
 [![IntelliJ Platform](https://img.shields.io/badge/IntelliJ%20Platform-2023.1+-orange?logo=intellij-idea)](https://plugins.jetbrains.com/docs/intellij/welcome.html)
 [![JDK](https://img.shields.io/badge/JDK-17-red?logo=openjdk)](https://openjdk.org/)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/zanwenfu/jetbrains-ide-plugin)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-0b7285)](https://deepwiki.com/zanwenfu/jetbrains-ide-plugin)
 [![License](https://img.shields.io/badge/License-Apache_2.0-green.svg)](LICENSE)
 
 </div>
@@ -19,7 +19,7 @@
 
 > **See it in action** — ACR autonomously localizes a bug, retrieves context, and generates a patch, all from a natural-language description:
 
-https://github.com/user-attachments/assets/2f54b897-80f5-4396-a5ec-bd7429ba119b
+https://github.com/user-attachments/assets/37b0b53d-9a79-467b-a268-a08543ea5ea2
 
 ---
 
@@ -289,7 +289,7 @@ When a test failure occurs, the plugin **automatically**:
 #### 🎥 Demo Video
 Watch the full demonstration of prompting ACR Agent to diagnose a test failure:
 
-https://github.com/user-attachments/assets/36c861f4-0541-475f-a8b0-e99471fa3601
+https://github.com/user-attachments/assets/ebfe3f0c-1a2a-4dcb-9735-2538610302de
 
 ---
 
@@ -313,7 +313,7 @@ The plugin embeds a full **SonarLint analysis engine** supporting both **Java** 
 #### 🎥 Demo Video
 Watch the full demonstration of prompting ACR Agent to fix SonarLint issues:
 
-https://github.com/user-attachments/assets/7306e662-08b9-4030-a9a5-1043fd80c5d5
+https://github.com/user-attachments/assets/6a892c38-bd30-45fa-9807-f83a99f4a48d
 
 ---
 
@@ -354,7 +354,7 @@ After reviewing the patch, two buttons appear:
 #### 🎥 Demo Video
 Watch the full demonstration of ACR Plugin performs Patch Alignment:
 
-https://github.com/user-attachments/assets/41a5ac45-9812-40d2-bce9-3ae7de60bbc3
+https://github.com/user-attachments/assets/372ed210-a592-4367-8e72-f550c7e599f0
 
 ### 3. Rating the Patch
 
